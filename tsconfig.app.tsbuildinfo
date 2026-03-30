@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/components/KanbanBoard.tsx","./src/components/OrderCard.tsx","./src/components/Sidebar.tsx","./src/data/orders.ts"],"version":"5.9.3"}
